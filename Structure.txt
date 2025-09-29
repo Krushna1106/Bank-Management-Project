@@ -1,0 +1,18 @@
+Bank Management Project
+Create Bank Account
+. Name
+. Age
+. Email
+. Pin
+. Account Number 
+Details
+. All The Provided Details
+Update Details
+. Update Name , Email, Pin
+Deposite
+. Adding Sum to 0 Balance Account 
+. limit of 10,000
+Withdraw
+. limit : Withdraw < Account balance
+. Limit < 10,000
+Delete Bank Account
